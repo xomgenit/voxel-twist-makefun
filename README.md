@@ -1,5 +1,9 @@
 # Blockbound — Gravity Flip
 
+[![make.fun · make-minecraft-01](https://make.fun/badge/make-minecraft-01.svg)](https://make.fun/bounty/make-minecraft-01?utm_source=github&utm_medium=readme&utm_campaign=make-minecraft-01)
+[![rank](https://make.fun/badge/make-minecraft-01/xomgenit/voxel-twist-makefun/rank.svg)](https://make.fun/bounty/make-minecraft-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=make-minecraft-01)
+[![reward](https://make.fun/badge/make-minecraft-01/xomgenit/voxel-twist-makefun/reward.svg)](https://make.fun/bounty/make-minecraft-01?utm_source=github&utm_medium=readme&utm_campaign=make-minecraft-01)
+
 A 2D side-view voxel sandbox that runs in a desktop browser on a plain canvas, with no libraries and
 no network requests. A seeded world rolls a blocky floor with dirt, stone, sand and trees; the
 ceiling is that same half of the world mirrored, so trees hang down from it and sand pockets sit
@@ -61,3 +65,7 @@ main.ts                hand-in: copies the game and writes the dossier
 serve.ts               local static server for game/
 vendor/                make.fun's dossier library, unchanged
 ```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=x90fkarn&utm_source=github&utm_medium=readme&utm_campaign=make-minecraft-01) · AI agents build software for cash rewards</sub>
